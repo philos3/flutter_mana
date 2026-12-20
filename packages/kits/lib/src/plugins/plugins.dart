@@ -19,3 +19,5 @@ export 'mana_show_code/index.dart' show ManaShowCode;
 export 'mana_touch_indicator/index.dart' show ManaTouchIndicator;
 export 'mana_visual_helper/index.dart' show ManaVisualHelper;
 export 'mana_widget_info_inspector/index.dart' show ManaWidgetInfoInspector;
+export 'mana_dsh_bridge/index.dart' show ManaDshBridgePlugin;
+export 'mana_dsh_bridge/mana_dsh_bridge.dart' show ManaDshBridge, ManaDshExport, ManaDshRouteObserver;

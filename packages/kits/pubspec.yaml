@@ -1,6 +1,7 @@
 name: flutter_mana_kits
 description: "Flutter Mana Kits"
 version: 2.0.0-rc.4
+publish_to: none
 homepage: https://github.com/lhlyu/flutter_mana/tree/master/packages/kits
 repository: https://github.com/lhlyu/flutter_mana
 documentation: https://github.com/lhlyu/flutter_mana
@@ -23,6 +24,8 @@ dependencies:
   device_info_plus: ^13.3.0
   package_info_plus: ^10.2.2
   vm_service: ^15.4.0
+  dsh_design_export:
+    path: ../../../cursor/dsh-plugins-src/dsh_design_export
 
 dev_dependencies:
   flutter_test:
